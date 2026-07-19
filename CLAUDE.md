@@ -10,3 +10,4 @@
 - Write clean code
 - Use Conventional Commits
 - Explain complex code when necessary
+- Keep components reusable.
