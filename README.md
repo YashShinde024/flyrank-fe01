@@ -56,3 +56,21 @@ npm run dev
 ## License
 
 This project is licensed under the MIT License.
+
+## FE-02: Settings Page
+
+### Features
+- React Hook Form for form state management
+- Zod schema validation
+- Accessible form controls with associated labels
+- Inline validation errors
+- Disabled submit button during async save
+- Success message after save
+- Responsive layout
+- Unit tests with Vitest and React Testing Library
+
+### Verification
+- Self-reviewed implementation
+- All tests passing
+- Accessibility checked
+- Edge cases handled (empty fields, invalid email, duplicate submissions)
